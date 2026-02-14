@@ -1,0 +1,12 @@
+{
+  "name": "clawquest",
+  "version": "1.0.0",
+  "description": "AI RPG Adventure skill for OpenClaw — text-based adventures with AI-generated scenes",
+  "bin": { "clawquest": "./bin/cli.js" },
+  "files": ["bin/", "skill/", "data/", "templates/", "SKILL.md"],
+  "keywords": ["openclaw", "rpg", "adventure", "game", "text-adventure", "ai-agent", "dungeon", "fantasy"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/94090397/clawquest" },
+  "funding": { "type": "custom", "url": "https://afdian.com/a/clawquest" },
+  "engines": { "node": ">=18.0.0" }
+}
